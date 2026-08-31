@@ -61,6 +61,7 @@ thinking is not lost and does not get mistaken for a decision.
 | | |
 |---|---|
 | [`autonomous_behavior.md`](ideas/autonomous_behavior.md) | The behavior stack: what the runtime's brain has to give up, and the ideas the chorale and theremin work left behind. |
+| [`market-analysis-servo-robots.md`](ideas/market-analysis-servo-robots.md) | Servo-robot market survey (Vietnamese): the three BDX-derived projects with in-repo evidence, the hobby humanoids outside it, and where an RL layer on cheap servo hardware is still missing. |
 
 ## Elsewhere
 
